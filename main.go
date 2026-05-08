@@ -70,7 +70,7 @@ func (f Filosofo) viver() {
 
 		comer(f.id)
 
-		// Libera os garfos
+		// libera os garfos
 		f.garfoEsquerdo.Unlock()
 		f.garfoDireito.Unlock()
 
